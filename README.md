@@ -17,20 +17,20 @@ You can clone this repository or download as ZIP.
 
 ```bash
 git clone https://github.com/argalusmp/todolist_indomonangjadi.git
-cd TodoList_IndomonangJadi
+cd todolist_indomonangjadi
 ```
 
 ### B. Create Virtual Environment
 - Windows (PowerShell):
 ```bash
-python -m venv .venv
-.venv\Scripts\Activate.ps1
+python -m venv venv
+venv\Scripts\Activate.ps1
 ```
 
 - macOS/Linux:
 ```bash
-python3 -m venv .venv
-source .venv/bin/activate
+python -m venv venv
+source venv/Scripts/activate
 ```
 
 ### C. Install Dependencies

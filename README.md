@@ -39,7 +39,7 @@ pip install -r requirements.txt
 ```
 
 ### D. Configure Database
-By default, the app uses SQLite file `app_todolist.db` in project root, configured in `config.py`, and auto generate when app running for the first time.
+By default, the app uses SQLite file `app_todolist.db` in project root, configured in `config.py`, and auto generate when app running for the first time --- You can use like DBeaver(upload .db file to DBeaver SQLite) for see Database with UI based.
 
 Tips:
 - To reset database, stop the app and delete `app_todolist.db`, then run again to recreate tables.
